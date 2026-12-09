@@ -5,13 +5,11 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
-        n = nums
-        t = target
-        ind= []
-        for i in range(len(n)):
-            for j in range(i+1,len(n)):
-                if (n[i]+n[j]==t):
-                    ind.append(i)
-                    ind.append(j)
-                    break
-        return ind
+        res = []
+        for i in range(len(nums)):
+            for j in range(i+1,len(nums)):
+                 if nums[i]+nums[j]==target:
+                    res.append(i)
+                    res.append(j)
+        return res
+        
