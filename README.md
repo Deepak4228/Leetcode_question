@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Deepak4228/Leetcode_question/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/Deepak4228/Leetcode_question/tree/master/0043-multiply-strings) |
 | [0171-excel-sheet-column-number](https://github.com/Deepak4228/Leetcode_question/tree/master/0171-excel-sheet-column-number) |
 | [0263-ugly-number](https://github.com/Deepak4228/Leetcode_question/tree/master/0263-ugly-number) |
